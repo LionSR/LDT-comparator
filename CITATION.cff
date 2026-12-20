@@ -1,0 +1,76 @@
+cff-version: 1.2.0
+title: "LDT-comparator: Comparator Challenge for the Quantum Low Individual-Degree Test"
+message: "If you use this comparator audit wrapper or formalization, please cite this repository and the accompanying paper."
+type: software
+version: "1.0.0"
+date-released: "2026-12-20"
+authors:
+  - family-names: Lu
+    given-names: Sirui
+    affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"
+  - family-names: Deng
+    given-names: Ruixuan
+    affiliation: "Tsinghua University"
+  - family-names: Ji
+    given-names: Zhengfeng
+    affiliation: "Tsinghua University"
+repository-code: "https://github.com/LionSR/LDT-comparator"
+url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-08-18-000001"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - comparator
+  - MIP* = RE
+  - low-degree test
+  - quantum complexity theory
+  - formal verification
+preferred-citation:
+  type: article
+  title: "Long-Horizon Autoformalization of a Core Theorem Underlying MIP* = RE"
+  authors:
+    - family-names: Lu
+      given-names: Sirui
+    - family-names: Deng
+      given-names: Ruixuan
+    - family-names: Zhu
+      given-names: Yanqiao
+    - family-names: Ji
+      given-names: Zhengfeng
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2609.19814"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2609.19814"
+references:
+  - type: article
+    title: "Quantum soundness of the classical low individual degree test"
+    authors:
+      - family-names: Ji
+        given-names: Zhengfeng
+      - family-names: Natarajan
+        given-names: Anand
+      - family-names: Vidick
+        given-names: Thomas
+      - family-names: Wright
+        given-names: John
+      - family-names: Yuen
+        given-names: Henry
+    year: 2020
+    identifiers:
+      - type: other
+        value: "arXiv:2009.12982"
+        description: "arXiv preprint"
+    url: "https://arxiv.org/abs/2009.12982"
+  - type: software
+    title: "MIPStarRE: Lean 4 Formalization of Core Theorems Underlying MIP* = RE"
+    authors:
+      - family-names: Lu
+        given-names: Sirui
+      - family-names: Deng
+        given-names: Ruixuan
+      - family-names: Zhu
+        given-names: Yanqiao
+      - family-names: Ji
+        given-names: Zhengfeng
+    repository-code: "https://github.com/LionSR/MIPStarRE"
